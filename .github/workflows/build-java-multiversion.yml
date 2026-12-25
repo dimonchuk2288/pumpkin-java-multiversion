@@ -10,6 +10,7 @@ jobs:
       - name: Checkout Pumpkin (same code as the server)
         uses: actions/checkout@v4
         with:
+          repository: dimonchuk2288/Pumpkin
           path: Pumpkin
 
       - name: Clone pumpkin-java-multiversion next to Pumpkin
